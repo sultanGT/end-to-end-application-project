@@ -1,0 +1,17 @@
+
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: end-to-end-app
+
+spec:
+  type: ClusterIP
+
+  selector:
+    app: end-to-end-app
+
+  ports:
+    - protocol: TCP
+      port: 8000
+      targetPort: 8000
